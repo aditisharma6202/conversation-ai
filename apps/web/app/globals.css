@@ -1,0 +1,15 @@
+@config "../tailwind.config.js";
+@import "tailwindcss";
+@reference "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-text-primary antialiased;
+}
+
+.gradient-shell {
+  background-color: #F5F5F5;
+}
